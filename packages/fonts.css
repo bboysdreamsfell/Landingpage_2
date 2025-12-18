@@ -1,0 +1,10 @@
+/*********************************
+            IMPORT
+**********************************/
+@import url('https://fonts.googleapis.com/css2?family=Goldman:wght@400;700&display=swap');
+
+:root{
+    --default_font:"Goldman", sans-serif;
+    --title_font:"Goldman", sans-serif;
+    --styled_font:;
+}

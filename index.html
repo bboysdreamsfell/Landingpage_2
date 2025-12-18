@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<!--TITLE-->
+<title>JohnOConner</title>
+
+<!--SHORTCUT ICON-->
+<link rel="shortcut icon" href="assets/images/logo.png" />
+
+<!--META TAGS-->
+<meta charset="UTF-8" />
+<meta content="IE=edge,chrome=1" http-equiv="X-UA-Compatible"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, user-scalable=no" />
+
+<!--JQUERY CDN-->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+<!--ICONIFY CDN-->
+<script src="https://code.iconify.design/iconify-icon/2.0.0/iconify-icon.min.js"></script>
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css">
+<script src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js"></script>
+
+<!--STYLE SHEET-->
+<link rel="stylesheet" href="assets/css/home.css" />
+
+</head>
+<body>
+
+<!--MAIN-->
+<main>
+    
+    <!--NAV-->
+    <nav>
+        <figure class="logo text-focus-in">
+            <figcaption>John<em>O</em>Conner<em>.</em></figcaption>
+        </figure>
+        <ul class="icon_buttons">
+            <li class="text-focus-in">
+                <a href="javascript:void(0)" class="icon_btn hint--left" aria-label="Call me">
+                    <iconify-icon icon="solar:call-chat-bold"></iconify-icon>
+                </a>
+            </li>
+            <li class="text-focus-in">
+                <a href="javascript:void(0)" class="icon_btn hint--left" aria-label="Mail me">
+                    <iconify-icon icon="streamline:send-email-solid"></iconify-icon>
+                </a>
+            </li>
+            <li class="text-focus-in">
+                <a href="javascript:void(0)" class="icon_btn hint--left" aria-label="Whatsapp">
+                    <iconify-icon icon="ri:whatsapp-fill"></iconify-icon>
+                </a>
+            </li>
+        </ul>
+    </nav>
+    
+    <!--HEADER-->
+    <header class="flex padding_2">
+        <h1 class="title big text-focus-in">Comfortable Rides <span class="strike">Anytime You Need</span></h1>
+        <figure class="hero">
+            <img src="assets/images/hero.jpg" alt="" class="text-focus-in" />
+        </figure>
+        <article class="flex">
+            <p class="flex_content text-focus-in">I provide comfortable and dependable taxi rides for daily travel, airport transfers or outstation trips with smooth driving and honest pricing.</p>
+            <ul class="buttons flex_content">
+                <li>
+                    <a href="javacript:void(0)" class="btn btn_border_lite text-focus-in">Connect with me</a>
+                </li>
+            </ul>
+        </article>
+    </header>
+    
+    <!--DIVISION_1-->
+    <div class="division_1 padding_2">
+        <ul class="cards flex">
+            <li class="card flex_content text-focus-in">
+                <img src="assets/images/icons/1.svg" alt="" class="icon" />
+                <h4 class="title small">Competitive Price</h4>
+                <p>Fair and transparent price with no hidden charges.</p>
+            </li>
+            <li class="card flex_content text-focus-in">
+                <img src="assets/images/icons/1.svg" alt="" class="icon" />
+                <h4 class="title small">Well Maintained Vehicle</h4>
+                <p>Clean, hygenic and regularly serviced vehicle for every ride.</p>
+            </li>
+            <li class="card flex_content text-focus-in">
+                <img src="assets/images/icons/1.svg" alt="" class="icon" />
+                <h4 class="title small">Years of Driving Experience</h4>
+                <p>Experienced and responsible driver with strong local route knowledge.</p>
+            </li>
+        </ul>
+    </div>
+    
+    <!--DIVISION_2-->
+    <div class="division_2 flex padding_2" id="contact">
+        <section class="left_section flex_content flex">
+            <article>
+                <h2 class="title medium text-focus-in">Travel begins with contact</h2>
+                <hgroup class="text-focus-in">
+                    <p class="small">Have a question or need a ride?</p>
+                    <p>Contact me anytime for quick assistance and bookings.</p>
+                </hgroup>
+            </article>
+            <a href="javascript:void(0)" class="icon text-focus-in">
+                <iconify-icon icon="guidance:up-arrow"></iconify-icon>
+            </a>
+        </section>
+        <section class="right_section flex_content">
+            <form id="contactform" class="padding_1 text-focus-in">
+                <hgroup class="flex">
+                    <fieldset class="flex_content">
+                        <label for="fname">First name</label>
+                        <input type="text" name="fname" id="fname" maxlength="60" input-mode="text" required />
+                    </fieldset>
+                    <fieldset class="flex_content">
+                        <label for="lname">Last name</label>
+                        <input type="text" name="lname" id="lname" maxlength="60" input-mode="text" required />
+                    </fieldset>
+                </hgroup>
+                <hgroup class="flex">
+                    <fieldset class="flex_content">
+                        <label for="cno">Contact number</label>
+                        <input type="tel" name="tel" id="cno" maxlength="15" input-mode="number" required />
+                    </fieldset>
+                    <fieldset class="flex_content">
+                        <label for="email">Email address</label>
+                        <input type="email" name="email" id="email" maxlength="60" input-mode="email" required />
+                    </fieldset>
+                </hgroup>
+                <fieldset class="flex_content">
+                    <label for="mssg">Message</label>
+                    <textarea name="mssg" id="mssg" maxlength="500"></textarea>
+                    <sub class="count">0/500 Characters</sub>
+                </fieldset>
+                <fieldset class="flex_content">
+                    <button class="btn btn_black">Connect with me</button>
+                </fieldset>
+            </form>
+        </section>
+    </div>
+    
+    <!--DIVISION_3-->
+    <div class="division_3 padding_2 splide" id="my-slider">
+        <hgroup class="title_header flex text-focus-in">
+            <h2 class="title medium">On The Road Stories</h2>
+            <p>My real travel experiences, driving insights, and usefull tips from the road.</p>
+        </hgroup>
+        <section class="splide__track">
+            <ul class="splide__list">
+                <li class="splide__slide text-focus-in">
+                    <figure>
+                        <img src="assets/images/blog/01.jpg" alt="" />
+                    </figure>
+                    <p>Simple tips to make your daily</p>
+                </li>
+                <li class="splide__slide text-focus-in">
+                    <figure>
+                        <img src="assets/images/blog/02.jpg" alt="" />
+                    </figure>
+                    <p>Long distance journeys</p>
+                </li>
+                <li class="splide__slide text-focus-in">
+                    <figure>
+                        <img src="assets/images/blog/03.jpg" alt="" />
+                    </figure>
+                    <p>Worry free ride</p>
+                </li>
+                <li class="splide__slide text-focus-in">
+                    <figure>
+                        <img src="assets/images/blog/04.jpg" alt="" />
+                    </figure>
+                    <p>Smooth & safer</p>
+                </li>
+            </ul>
+        </section>
+    </div>
+    
+    <!--FOOTER-->
+    <footer class="flex padding_2">
+        <ul class="social_icons flex">
+            <li class="icon">
+                <a href="javascript:void(0)" class="medium hint--top text-focus-in" aria-label="Facebook">
+                    <iconify-icon icon="qlementine-icons:facebook-16"></iconify-icon>
+                </a>
+            </li>
+            <li class="icon">
+                <a href="javascript:void(0)" class="medium hint--top text-focus-in" aria-label="Instagram">
+                    <iconify-icon icon="akar-icons:instagram-fill"></iconify-icon>
+                </a>
+            </li>
+            <li class="icon">
+                <a href="javascript:void(0)" class="medium hint--top text-focus-in" aria-label="Youtube">
+                    <iconify-icon icon="teenyicons:youtube-outline"></iconify-icon>
+                </a>
+            </li>
+            <li class="icon">
+                <a href="javascript:void(0)" class="medium hint--top text-focus-in" aria-label="LinkedIn">
+                    <iconify-icon icon="hugeicons:linkedin-01"></iconify-icon>
+                </a>
+            </li>
+        </ul>
+        <ul class="links flex text-focus-in">
+            <li>
+                <a href="javascript:void(0)">Home</a>
+            </li>
+            <li>
+                <a href="javascript:void(0)">On-Road stories</a>
+            </li>
+            <li>
+                <a href="javascript:void(0)">Connect with me</a>
+            </li>
+        </ul>
+        <section class="sub_footer flex text-focus-in">
+            <aside>
+                © 2025 websitename
+            </aside>
+            <ul class="links">
+                <li>
+                    <a href="javascript:void(0)">Privacy policy</a>
+                </li>
+            </ul>
+        </section>
+    </footer>
+    
+    <div class="cursor"></div>
+
+</main>
+
+<!--JAVASCRIPT-->
+<script src="assets/js/main.js"></script>
+<script src="assets/js/home.js"></script>
+</body>
+</html>
